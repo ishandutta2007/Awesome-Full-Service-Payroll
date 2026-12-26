@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Full-Service-Payroll/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Full-Service-Payroll?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Full-Service-Payroll/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Full-Service-Payroll?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -55,57 +55,57 @@ The global payroll software market is valued at approximately **$13.0B–$13.8B 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted descending by GitHub stars.*
+*Sorted descending by GitHub_Stars.*
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite uniting employee contracts, work entries, attendance/timesheet validation, expense reimbursements, and double-entry accounting journal integration (expandable via OCA `hr-payroll` community modules).
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Self-hosted open-source document management system with Tesseract OCR and ML auto-tagging—archiving signed employee tax forms (`W-4`/`I-9`/`W-9`), investment proofs, and statutory payroll challans for audits.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Comprehensive open-source enterprise ERP pairing natively with Frappe HR to post double-entry payroll journal entries, track cost-center salary allocations, generate bank payment files, and handle regional statutory compliance (including India TDS/PF/ESI/PT).
 
-- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub_Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
   Mission-critical, high-throughput open-source double-entry financial accounting database written in Zig—ideal for FinTech/HRTech builders powering real-time earned-wage access (EWA), tax escrow accounts, and multi-party payroll clearing.
 
-- **[Gotenberg (`gotenberg/gotenberg`)](https://github.com/gotenberg/gotenberg)** [![GitHub stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers)  
+- **[Gotenberg (`gotenberg/gotenberg`)](https://github.com/gotenberg/gotenberg)** [![GitHub_Stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers)  
   High-reliability open-source Docker-powered HTML/CSS-to-PDF rendering API automating high-volume, password-protected employee payslip, W-2/1099/Form-16, and tax-statement PDF generation.
 
-- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, open-source online accounting software for small businesses with a dedicated Payroll app, vendor/contractor payouts, expense tracking, and double-entry general ledger reporting.
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Flagship 100% open-source HR and Payroll suite offering configurable Salary Structures, Earnings/Deductions formulas, Income Tax Slabs, tax exemption declarations, bulk Payroll Entry runs, shift/attendance-based pay, PDF salary slips, and employee self-service portals.
 
-- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Open-source billing and payment orchestration platform useful for recurring contractor retainers, automated payout scheduling, invoice reconciliation, and multi-currency ledgering.
 
-- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Leading open-source time-tracking and shift-logging platform capturing hourly employee worklogs, overtime thresholds, and project allocations for accurate gross-pay calculation.
 
-- **[GoRules ZEN Engine (`gorules/zen`)](https://github.com/gorules/zen)** [![GitHub stars](https://img.shields.io/github/stars/gorules/zen?style=social&color=white)](https://github.com/gorules/zen/stargazers)  
+- **[GoRules ZEN Engine (`gorules/zen`)](https://github.com/gorules/zen)** [![GitHub_Stars](https://img.shields.io/github/stars/gorules/zen?style=social&color=white)](https://github.com/gorules/zen/stargazers)  
   Ultra-fast open-source business rules engine written in Rust empowering payroll engineers to externalize and version-control complex progressive tax brackets, overtime multipliers, and regional statutory caps in clean decision tables.
 
-- **[Horilla HRMS (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HRMS (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   Modern, feature-rich open-source HR and Payroll management platform built on Python/Django featuring customizable allowance/deduction rules, tax brackets, attendance/leave integration, loan/advance deductions, and payslip generation.
 
-- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   Programmable open-source double-entry financial ledger written in Go—designed for tracking complex money flows, payroll clearing, tax withholdings, and instant contractor disbursements.
 
-- **[OrangeHRM (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Battle-tested open-source HRIS platform providing employee master data, attendance/time tracking, leave management, and payroll connector APIs for small and midsize enterprises.
 
-- **[IceHrm (`gamonoid/icehrm`)](https://github.com/gamonoid/icehrm)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
+- **[IceHrm (`gamonoid/icehrm`)](https://github.com/gamonoid/icehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
   Mature, self-hosted open-source Human Resource Management System supporting employee self-service, attendance logs, salary component configuration, and payslip reporting.
 
-- **[Moov ACH (`moov-io/ach`)](https://github.com/moov-io/ach)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)  
+- **[Moov ACH (`moov-io/ach`)](https://github.com/moov-io/ach)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)  
   Industry-standard open-source Go library and microservice for generating, parsing, and validating NACHA ACH direct-deposit files (`PPD`/`CCD`) for US salary disbursements.
 
-- **[Sentrifugo (`sapplica/sentrifugo`)](https://github.com/sapplica/sentrifugo)** [![GitHub stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
+- **[Sentrifugo (`sapplica/sentrifugo`)](https://github.com/sapplica/sentrifugo)** [![GitHub_Stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
   Free and open-source human resource management system featuring employee self-service, time management, performance appraisals, and payroll-ready attendance exports.
 
-- **[Moov ISO 20022 (`moov-io/iso20022`)](https://github.com/moov-io/iso20022)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white)](https://github.com/moov-io/iso20022/stargazers)  
+- **[Moov ISO 20022 (`moov-io/iso20022`)](https://github.com/moov-io/iso20022)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white)](https://github.com/moov-io/iso20022/stargazers)  
   Open-source Go library for reading, writing, and validating international SEPA/SWIFT ISO 20022 (`pain.001`) salary disbursement batches.
 
 ---
