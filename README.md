@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Gusto Full-Service Payroll](https://gusto.com)**  
-
-  All-in-one cloud payroll, HR, and benefits platform automating federal/state/local payroll tax filings, W-2s and 1099s, new-hire reporting, direct deposits, and accounting integrations.
-
-
-
-- **[Rippling Payroll](https://rippling.com)**  
-
-  Global workforce and automated payroll platform synchronizing HRIS, time tracking, benefits, and device management to run domestic and international payroll in minutes with full tax compliance.
-
-
-
-- **[OnPay](https://onpay.com)**  
-
-  Full-service cloud payroll and HR software built for small and midsize businesses featuring unlimited pay runs, automated tax filings, vertical-specific compliance (agriculture, nonprofits, restaurants), and Xero/QuickBooks sync.
-
-
-
-- **[Intuit QuickBooks Payroll](https://intuit.com)**  
-
-  Cloud payroll suite tightly integrated with QuickBooks Online and Enterprise offering Same-Day Direct Deposit, automated payroll tax penalty protection, time tracking, and workers' comp administration.
-
-
-
-- **[Paychex Flex](https://paychex.com)**  
-
-  Enterprise-capable cloud payroll, HR, and benefits administration platform featuring 24/7 compliance support, garnishment payment services, time-and-attendance, and general ledger reporting.
-
-
-
-- **[Patriot Payroll](https://patriotsoftware.com)**  
-
-  Affordable, user-friendly online payroll and accounting software offering full-service tax filing, direct deposit, employee self-service portals, and time-off accruals for small businesses.
-
-
-
-- **[Square Payroll](https://squareup.com)**  
-
-  Streamlined payroll platform tailored for retail, hospitality, and hourly teams integrating directly with Square POS timecards, tip pooling, instant cash-out, and automated tax filings.
-
-
-
-- **[ADP RUN (RUN Powered by ADP)](https://adp.com)**  
-
-  Small-business payroll and HR platform backed by ADP's global compliance engine providing automated tax filings, garnishment handling, background checks, and new-hire onboarding.
-
-
-
-- **[Justworks](https://justworks.com)**  
-
-  Professional Employer Organization (PEO) and global payroll platform uniting automated payroll, multi-state tax compliance, enterprise-grade health benefits, and 24/7 HR support.
-
-
-
-- **[TriNet](https://trinet.com)**  
-
-  Full-service PEO and HR solutions provider delivering industry-tailored payroll processing, employment tax compliance, risk mitigation, and fortune-500-caliber employee benefits for SMBs.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[ADP RUN](https://adp.com)** | Small-business payroll and HR platform (1–49 employees) backed by ADP's global compliance engine providing automated tax filings, garnishment handling, background checks, and new-hire onboarding. | ~$79/month base + $3–$5/employee/month (Essential Payroll, quote-based) | No self-serve free trial or free-forever plan; offers promotional 3–6 months free with qualifying annual/multi-year contracts. | ~$122B–$125B market cap ($21.95B FY26 revenue) |
+| **[Intuit QuickBooks Payroll](https://intuit.com)** | Cloud payroll suite tightly integrated with QuickBooks Online and Enterprise offering next-day/same-day direct deposit, automated payroll tax penalty protection, time tracking, and workers' comp administration. | $50/month base + $7/employee/month (Workforce Payroll / Core) | 30-day free trial on the monthly base subscription fee (cannot be combined with introductory 50%-off promos; auto-renews if not canceled). | ~$73B–$75B market cap ($21.45B FY26 revenue) |
+| **[Square Payroll](https://squareup.com)** | Streamlined payroll platform tailored for retail, hospitality, and hourly teams integrating directly with Square POS timecards, tip pooling, instant cash-out, and automated tax filings. | $0/month base + $6/contractor/month (Contractor-Only); $35/month base + $6/person/month (Full-Service W-2) | No free-forever W-2 plan; 30-day promotional free trial for new full-service accounts, plus free seasonal inactivity pausing. | ~$44B–$46B market cap ($25.65B TTM revenue, Block, Inc.) |
+| **[Paychex Flex](https://paychex.com)** | Enterprise-capable cloud payroll, HR, and benefits administration platform featuring 24/7 compliance support, garnishment payment services, time-and-attendance, and general ledger reporting. | $39/month base + $5/employee/month (Paychex Flex Essentials, <10–20 employees) | No standard free trial or free-forever plan; promotional up to 6 months free via invoice credits for eligible 1–49 employee businesses on 12-month agreements. | ~$38.4B–$39.4B market cap ($6.51B FY26 revenue) |
+| **[Rippling Payroll](https://rippling.com)** | Global workforce and automated payroll platform synchronizing HRIS, time tracking, benefits, and device management to run domestic and international payroll in minutes with full tax compliance. | $8/employee/month (Rippling Unity core) + separate Payroll module & base fees | No self-serve free trial for core payroll (demo-only); eligible VC-backed startups get up to 6 months free via the Rippling Startup Program. | $16.8B valuation ($1B+ ARR) |
+| **[Gusto Full-Service Payroll](https://gusto.com)** | All-in-one cloud payroll, HR, and benefits platform automating federal/state/local payroll tax filings, W-2s and 1099s, new-hire reporting, direct deposits, and accounting integrations. | $49/month base + $6/person/month (Simple Plan) | No free-forever plan or live payroll trial; free account setup, company configuration, and employee onboarding until first live payroll run. | $9.3B valuation ($1B+ TTM revenue) |
+| **[TriNet](https://trinet.com)** | Full-service PEO and HR solutions provider delivering industry-tailored payroll processing, employment tax compliance, risk mitigation, and enterprise-grade employee benefits for SMBs. | ~$35–$65+/employee/month (HR Plus / ASO); ~$150–$300/employee/month (PEO) | No free trial, sandbox, or free-forever plan; evaluation requires a guided live demo with sales. | ~$2.75B–$3.03B market cap ($5.01B FY25 revenue) |
+| **[Justworks](https://justworks.com)** | Professional Employer Organization (PEO) and global payroll platform uniting automated payroll, multi-state tax compliance, enterprise-grade health benefits, and 24/7 HR support. | $50/month base + $8/employee/month (Standalone Payroll); $79/employee/month (PEO Basic) | No free trial or free-forever plan; requires paid onboarding. | ~$1.4B valuation (~$500M FY26 net revenue est.) |
+| **[OnPay](https://onpay.com)** | Full-service cloud payroll and HR software built for small and midsize businesses featuring unlimited pay runs, automated tax filings, vertical-specific compliance, and Xero/QuickBooks sync. | $49/month base + $6/person/month | First month free (base and per-person fees waived for 30 days; requires connecting a business bank account). | ~$288M valuation (~$27M–$27.5M ARR est.) |
+| **[Patriot Payroll](https://patriotsoftware.com)** | Affordable, user-friendly online payroll and accounting software offering full-service tax filing, direct deposit, employee self-service portals, and time-off accruals for small businesses. | $17/month base + $4/worker/month (Basic); $37/month base + $5/worker/month (Full Service) | 30-day free trial for new accounts (no setup fees or contracts), followed by 50% off for the first 3 months. | ~$200M+ historical valuation (~$28M–$31M ARR est.) |
 
 
 
