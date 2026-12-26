@@ -1,46 +1,42 @@
-# Awesome-Full-Service-Payroll
+<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome Full-Service Payroll Banner" width="100%" />
+</p>
 
-### Top Full-Service Payroll Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Full-Service-Payroll/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Full-Service-Payroll?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 💸 Awesome Full-Service Payroll
 
-
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
-*Focused on End-to-End Automated Payroll Processing, Tax Withholding & Statutory Compliance (W-2/1099/TDS/PF/ESI/PAYE), Time & Attendance Integration, Direct-Deposit ACH/Bank Batch Rails, Employee Self-Service Payslips & General Ledger Journal Posting*  
+> **The definitive, curated directory of Full-Service Payroll SaaS platforms, PEOs, and Open-Source Payroll, HRIS, Tax Compliance, and Banking Rail projects.**  
+> *Focused on End-to-End Automated Payroll Processing, Tax Withholding & Statutory Compliance (W-2 / 1099 / TDS / PF / ESI / PAYE), Time & Attendance Integration, Direct-Deposit ACH / SEPA / ISO 20022 Bank Batch Rails, Employee Self-Service Payslips, and General Ledger Journal Posting.*
 
 **Last updated: December 2026**
 
+Whether you are a **People Ops director**, **payroll engineer**, **financial controller**, or **HRTech / FinTech architect**, this repository benchmarks the leading commercial payroll providers alongside self-hostable open-source payroll engines, programmable double-entry ledgers, tax rules engines, and payment rails.
 
+---
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Full-Service Payroll**. These payroll engines, HRIS suites, tax calculation libraries, and banking disbursement rails automate gross-to-net salary calculations—handling multi-tier tax withholdings, overtime and shift differentials, pre-tax/post-tax benefit deductions, direct-deposit ACH/NEFT/SEPA bank files, digital payslip portals, year-end tax filings, and automated General Ledger journal entries.
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [🏢 SaaS / Hosted Platforms](#-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
+---
 
-**Examples** include Gusto Full-Service Payroll, Rippling Payroll, OnPay, Intuit QuickBooks Payroll, Paychex Flex, Patriot Payroll, Square Payroll, ADP RUN, Justworks, and TriNet (the category leaders). 
+## 📊 Sector Overview & Market Dynamics
 
+The global payroll software market is valued at approximately **$13.0B–$13.8B in 2025** (and up to **$38.7B in 2026** when including broader payroll management and compliance services), projected to grow at an **8.8%–9.0% CAGR** through 2034. The sector is **moderately consolidated at the enterprise top tier**—where legacy leaders like ADP, Paychex, Workday, and SAP control over 60% of large-enterprise deployments—while remaining **highly fragmented across the mid-market and SMB segments**, with thousands of regional providers and modern challengers (such as Rippling, Gusto, and OnPay) competing on automation, multi-state/global compliance, and integrated HR/fintech workflows.
 
+---
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, flagship open-source full-stack HR & payroll suites (Frappe HR, ERPNext Payroll, Odoo Community Payroll/HR, Horilla HRMS, OrangeHRM, IceHrm, Sentrifugo), programmable payroll ledgers & tax rules engines (Formance Ledger, TigerBeetle, GoRules ZEN), direct-deposit ACH/ISO 20022 banking file generators (Moov ACH, Moov ISO 20022, Hyperswitch), and time-attendance & payslip archival stacks (Kimai, Paperless-ngx, Gotenberg) — ideal for People Ops directors, payroll engineers, financial controllers, and HRTech/FinTech architects.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## 🏢 SaaS / Hosted Platforms
 
 | Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,108 +51,76 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[OnPay](https://onpay.com)** | Full-service cloud payroll and HR software built for small and midsize businesses featuring unlimited pay runs, automated tax filings, vertical-specific compliance, and Xero/QuickBooks sync. | $49/month base + $6/person/month | First month free (base and per-person fees waived for 30 days; requires connecting a business bank account). | ~$288M valuation (~$27M–$27.5M ARR est.) |
 | **[Patriot Payroll](https://patriotsoftware.com)** | Affordable, user-friendly online payroll and accounting software offering full-service tax filing, direct deposit, employee self-service portals, and time-off accruals for small businesses. | $17/month base + $4/worker/month (Basic); $37/month base + $5/worker/month (Full Service) | 30-day free trial for new accounts (no setup fees or contracts), followed by 50% off for the first 3 months. | ~$200M+ historical valuation (~$28M–$31M ARR est.) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted descending by GitHub stars.*
 
-
-
-- **[Frappe HR (`frappe/hrms` - Complete Open-Source Payroll & HRIS)](https://github.com)**  
-
-  Flagship 100% open-source HR and Payroll suite offering configurable Salary Structures, Earnings/Deductions formulas, Income Tax Slabs, tax exemption declarations, bulk Payroll Entry runs, shift/attendance-based pay, PDF salary slips, and employee self-service portals.
-
-
-
-- **[ERPNext (`frappe/erpnext` - Accounting, Bank Files & Statutory Compliance)](https://github.com)**  
-
-  Comprehensive open-source enterprise ERP pairing natively with Frappe HR to post double-entry payroll journal entries, track cost-center salary allocations, generate bank payment files, and handle regional statutory compliance (including India TDS/PF/ESI/PT).
-
-
-
-- **[Odoo Community Edition (`odoo/odoo` - HR, Attendance, Timesheets & Accounting)](https://github.com)**  
-
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite uniting employee contracts, work entries, attendance/timesheet validation, expense reimbursements, and double-entry accounting journal integration (expandable via OCA `hr-payroll` community modules).
 
-
-
-- **[Horilla HRMS (`horilla-opensource/horilla`)](https://github.com)**  
-
-  Modern, feature-rich open-source HR and Payroll management platform built on Python/Django featuring customizable allowance/deduction rules, tax brackets, attendance/leave integration, loan/advance deductions, and payslip generation.
-
-
-
-- **[OrangeHRM (`orangehrm/orangehrm`)](https://github.com)**  
-
-  Battle-tested open-source HRIS platform providing employee master data, attendance/time tracking, leave management, and payroll connector APIs for small and midsize enterprises.
-
-
-
-- **[IceHrm (`gamonoid/icehrm`) & Sentrifugo (`sapplica/sentrifugo`)](https://github.com)**  
-
-  Mature, self-hosted open-source Human Resource Management Systems supporting employee self-service, attendance logs, salary component configuration, and payslip reporting.
-
-
-
-- **[Moov ACH (`moov-io/ach`) & Moov ISO 20022 (`moov-io/iso20022`)](https://github.com)**  
-
-  Industry-standard open-source Go libraries and microservices for generating, parsing, and validating NACHA ACH direct-deposit files (`PPD`/`CCD`) and international SEPA/SWIFT ISO 20022 (`pain.001`) salary disbursement batches.
-
-
-
-- **[Formance Ledger (`formancehq/ledger`) & TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com)**  
-
-  Mission-critical, programmable open-source double-entry financial ledgers written in Go and Zig—ideal for FinTech/HRTech builders powering real-time earned-wage access (EWA), tax escrow accounts, and multi-party payroll clearing.
-
-
-
-- **[GoRules ZEN Engine (`gorules/zen`)](https://github.com)**  
-
-  Ultra-fast open-source business rules engine written in Rust empowering payroll engineers to externalize and version-control complex progressive tax brackets, overtime multipliers, and regional statutory caps in clean decision tables.
-
-
-
-- **[Kimai (`kimai/kimai`) & Traggo (`traggo/server`)](https://github.com)**  
-
-  Leading open-source time-tracking and shift-logging platforms capturing hourly employee worklogs, overtime thresholds, and project allocations for accurate gross-pay calculation.
-
-
-
-- **[Gotenberg (`gotenberg/gotenberg`) & WeasyPrint (`Kozea/WeasyPrint`)](https://github.com)**  
-
-  High-reliability open-source HTML/CSS-to-PDF rendering engines automating high-volume, password-protected employee payslip, W-2/1099/Form-16, and tax-statement PDF generation.
-
-
-
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com)**  
-
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Self-hosted open-source document management system with Tesseract OCR and ML auto-tagging—archiving signed employee tax forms (`W-4`/`I-9`/`W-9`), investment proofs, and statutory payroll challans for audits.
 
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Comprehensive open-source enterprise ERP pairing natively with Frappe HR to post double-entry payroll journal entries, track cost-center salary allocations, generate bank payment files, and handle regional statutory compliance (including India TDS/PF/ESI/PT).
 
+- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+  Mission-critical, high-throughput open-source double-entry financial accounting database written in Zig—ideal for FinTech/HRTech builders powering real-time earned-wage access (EWA), tax escrow accounts, and multi-party payroll clearing.
 
-- **[Documenso (`documenso/documenso`) & DocuSeal (`docusealco/docuseal`)](https://github.com)**  
+- **[Gotenberg (`gotenberg/gotenberg`)](https://github.com/gotenberg/gotenberg)** [![GitHub stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers)  
+  High-reliability open-source Docker-powered HTML/CSS-to-PDF rendering API automating high-volume, password-protected employee payslip, W-2/1099/Form-16, and tax-statement PDF generation.
 
-  Self-hostable open-source electronic signature platforms automating legally binding employment offer letters, compensation revisions, direct-deposit authorizations, and tax withholding forms.
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  Free, open-source online accounting software for small businesses with a dedicated Payroll app, vendor/contractor payouts, expense tracking, and double-entry general ledger reporting.
 
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  Flagship 100% open-source HR and Payroll suite offering configurable Salary Structures, Earnings/Deductions formulas, Income Tax Slabs, tax exemption declarations, bulk Payroll Entry runs, shift/attendance-based pay, PDF salary slips, and employee self-service portals.
 
+- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+  Open-source billing and payment orchestration platform useful for recurring contractor retainers, automated payout scheduling, invoice reconciliation, and multi-currency ledgering.
 
-- **[Grist (`gristlabs/grist-core`) & xlwings (`xlwings/xlwings`)](https://github.com)**  
+- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+  Leading open-source time-tracking and shift-logging platform capturing hourly employee worklogs, overtime thresholds, and project allocations for accurate gross-pay calculation.
 
-  Modern open-source relational spreadsheet-database hybrid and Python-Excel bridge widely used by payroll controllers to audit gross-to-net variance (`Current Month vs. Prior Month`), bonus pools, and statutory return schedules.
+- **[GoRules ZEN Engine (`gorules/zen`)](https://github.com/gorules/zen)** [![GitHub stars](https://img.shields.io/github/stars/gorules/zen?style=social&color=white)](https://github.com/gorules/zen/stargazers)  
+  Ultra-fast open-source business rules engine written in Rust empowering payroll engineers to externalize and version-control complex progressive tax brackets, overtime multipliers, and regional statutory caps in clean decision tables.
 
+- **[Horilla HRMS (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+  Modern, feature-rich open-source HR and Payroll management platform built on Python/Django featuring customizable allowance/deduction rules, tax brackets, attendance/leave integration, loan/advance deductions, and payslip generation.
 
+- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+  Programmable open-source double-entry financial ledger written in Go—designed for tracking complex money flows, payroll clearing, tax withholdings, and instant contractor disbursements.
 
-- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com)**  
+- **[OrangeHRM (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+  Battle-tested open-source HRIS platform providing employee master data, attendance/time tracking, leave management, and payroll connector APIs for small and midsize enterprises.
 
-  Modular open-source payment orchestration switch written in Rust supporting instant contractor/gig-worker payouts and multi-rail settlement reconciliation.
+- **[IceHrm (`gamonoid/icehrm`)](https://github.com/gamonoid/icehrm)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
+  Mature, self-hosted open-source Human Resource Management System supporting employee self-service, attendance logs, salary component configuration, and payslip reporting.
 
+- **[Moov ACH (`moov-io/ach`)](https://github.com/moov-io/ach)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)  
+  Industry-standard open-source Go library and microservice for generating, parsing, and validating NACHA ACH direct-deposit files (`PPD`/`CCD`) for US salary disbursements.
 
+- **[Sentrifugo (`sapplica/sentrifugo`)](https://github.com/sapplica/sentrifugo)** [![GitHub stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
+  Free and open-source human resource management system featuring employee self-service, time management, performance appraisals, and payroll-ready attendance exports.
 
-- **[OpenBao (`openbao/openbao`) & Infisical (`Infisical/infisical`)](https://github.com)**  
+- **[Moov ISO 20022 (`moov-io/iso20022`)](https://github.com/moov-io/iso20022)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/iso20022?style=social&color=white)](https://github.com/moov-io/iso20022/stargazers)  
+  Open-source Go library for reading, writing, and validating international SEPA/SWIFT ISO 20022 (`pain.001`) salary disbursement batches.
 
-  Open-source secrets management and encryption-as-a-service platforms safeguarding employee SSNs/PAN/TINs, bank routing/account numbers, and corporate banking SFTP keys.
+---
 
+## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Full-Service-Payroll&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Full-Service-Payroll&type=date&legend=top-left)
 
-- **[Keycloak (`keycloak/keycloak`) & Authentik (`goauthentik/authentik`)](https://github.com)**  
+---
 
-  Enterprise open-source Identity Providers supplying SSO (OIDC/SAML), phishing-resistant MFA, and strict role-based isolation so payroll administrators and regular employees only access authorized records.
+## 💖 Support
+
+Thank you for exploring **Awesome Full-Service Payroll**! If you found this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** and open a PR to add or update payroll tools
+- 📢 **Share** it with your People Ops, Finance, or Engineering team
+- ☕ **Buy me a coffee** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
